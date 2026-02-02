@@ -6,9 +6,9 @@ This is a simple Tic Tac Toe game developed using HTML, CSS, and JavaScript.
 The game allows two players to play turn by turn on a 3×3 grid and determines the winner or a draw based on the moves made.
 
 # Technologies Used
-HTML – Structure of the game board
-CSS – Styling and layout of the game
-JavaScript – Game logic, player turns, and result checking
+~ HTML – Structure of the game board
+~ CSS – Styling and layout of the game
+~ JavaScript – Game logic, player turns, and result checking
 
 # How to Run the Project
 
